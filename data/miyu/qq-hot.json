@@ -1,94 +1,10 @@
 {
   "provider": "qq_music",
-  "updatedAt": "2026-12-02T17:04:17.647Z",
+  "updatedAt": "2026-12-03T21:13:10.710Z",
   "songs": [
     {
-      "name": "生如歌",
-      "artist": "周深",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 4
-        },
-        {
-          "source": "new",
-          "rank": 8
-        },
-        {
-          "source": "rise",
-          "rank": 3
-        },
-        {
-          "source": "popular",
-          "rank": 17
-        }
-      ],
-      "sourceCount": 4,
-      "bestRank": 3
-    },
-    {
-      "name": "人质宝贝",
-      "artist": "丁程鑫",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 2
-        },
-        {
-          "source": "rise",
-          "rank": 1
-        },
-        {
-          "source": "popular",
-          "rank": 1
-        }
-      ],
-      "sourceCount": 3,
-      "bestRank": 1
-    },
-    {
-      "name": "十二月的奇迹 (Miracles in December) (Chinese Ver.)",
-      "artist": "EXO (엑소)",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 2
-        },
-        {
-          "source": "rise",
-          "rank": 2
-        },
-        {
-          "source": "popular",
-          "rank": 4
-        }
-      ],
-      "sourceCount": 3,
-      "bestRank": 2
-    },
-    {
-      "name": "浪漫集结体",
-      "artist": "Ghost (王琳凯)",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 4
-        },
-        {
-          "source": "rise",
-          "rank": 4
-        },
-        {
-          "source": "popular",
-          "rank": 9
-        }
-      ],
-      "sourceCount": 3,
-      "bestRank": 4
-    },
-    {
-      "name": "CITY BOI",
-      "artist": "丁禹兮",
+      "name": "成全",
+      "artist": "江辰",
       "sources": [
         {
           "source": "new",
@@ -96,19 +12,35 @@
         },
         {
           "source": "rise",
-          "rank": 5
+          "rank": 3
         },
         {
           "source": "popular",
-          "rank": 13
+          "rank": 16
         }
       ],
       "sourceCount": 3,
-      "bestRank": 5
+      "bestRank": 3
     },
     {
-      "name": "巷口",
-      "artist": "梓渝",
+      "name": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
+      "artist": "BESTie (베스티)",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 1
+        },
+        {
+          "source": "rise",
+          "rank": 11
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 1
+    },
+    {
+      "name": "人质宝贝",
+      "artist": "丁程鑫",
       "sources": [
         {
           "source": "new",
@@ -116,7 +48,23 @@
         },
         {
           "source": "popular",
-          "rank": 2
+          "rank": 1
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 1
+    },
+    {
+      "name": "Hey, Somebody",
+      "artist": "肖俊",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 1
+        },
+        {
+          "source": "popular",
+          "rank": 10
         }
       ],
       "sourceCount": 2,
@@ -128,15 +76,47 @@
       "sources": [
         {
           "source": "hot",
-          "rank": 9
+          "rank": 6
         },
         {
           "source": "new",
-          "rank": 3
+          "rank": 2
         }
       ],
       "sourceCount": 2,
-      "bestRank": 3
+      "bestRank": 2
+    },
+    {
+      "name": "巷口",
+      "artist": "梓渝",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 3
+        },
+        {
+          "source": "popular",
+          "rank": 2
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 2
+    },
+    {
+      "name": "底牌",
+      "artist": "苏醒AllenSu",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 8
+        },
+        {
+          "source": "rise",
+          "rank": 2
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 2
     },
     {
       "name": "25°C",
@@ -144,7 +124,7 @@
       "sources": [
         {
           "source": "new",
-          "rank": 7
+          "rank": 5
         },
         {
           "source": "popular",
@@ -155,20 +135,268 @@
       "bestRank": 3
     },
     {
+      "name": "浪漫集结体",
+      "artist": "Ghost (王琳凯)",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 4
+        },
+        {
+          "source": "popular",
+          "rank": 8
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 4
+    },
+    {
       "name": "一眼万年",
       "artist": "林俊杰",
       "sources": [
         {
           "source": "hot",
-          "rank": 6
+          "rank": 5
         },
         {
           "source": "popular",
-          "rank": 10
+          "rank": 9
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 5
+    },
+    {
+      "name": "雪落昭苏",
+      "artist": "杨晓",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 14
+        },
+        {
+          "source": "popular",
+          "rank": 5
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 5
+    },
+    {
+      "name": "心动一半",
+      "artist": "Gareth.T",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 7
+        },
+        {
+          "source": "popular",
+          "rank": 6
         }
       ],
       "sourceCount": 2,
       "bestRank": 6
+    },
+    {
+      "name": "CITY BOI",
+      "artist": "丁禹兮",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 10
+        },
+        {
+          "source": "popular",
+          "rank": 14
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 10
+    },
+    {
+      "name": "该怎么写我",
+      "artist": "白小白",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 11
+        },
+        {
+          "source": "popular",
+          "rank": 15
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 11
+    },
+    {
+      "name": "爱是神明",
+      "artist": "王赫野",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 12
+        },
+        {
+          "source": "popular",
+          "rank": 12
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 12
+    },
+    {
+      "name": "生如歌",
+      "artist": "周深",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 13
+        },
+        {
+          "source": "popular",
+          "rank": 13
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 13
+    },
+    {
+      "name": "I Love You",
+      "artist": "2NE1 (투애니 원)",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 15
+        },
+        {
+          "source": "popular",
+          "rank": 18
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 15
+    },
+    {
+      "name": "我不难过",
+      "artist": "孙燕姿",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 2
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 2
+    },
+    {
+      "name": "天龙八部之宿敌",
+      "artist": "许嵩",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 3
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 3
+    },
+    {
+      "name": "愿与愁",
+      "artist": "林俊杰",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 4
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 4
+    },
+    {
+      "name": "孤独的自由 (我一个人守一人候)",
+      "artist": "san源",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 4
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 4
+    },
+    {
+      "name": "开口前 (Live)",
+      "artist": "容祖儿/薛之谦/周深/刘宇宁",
+      "sources": [
+        {
+          "source": "popular",
+          "rank": 4
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 4
+    },
+    {
+      "name": "Seer’s Dream",
+      "artist": "TheSeer/X80",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 5
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 5
+    },
+    {
+      "name": "Dienty",
+      "artist": "Nicholas Witt",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 6
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 6
+    },
+    {
+      "name": "我怀念的",
+      "artist": "孙燕姿",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 7
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 7
+    },
+    {
+      "name": "废物",
+      "artist": "TheSeer/X80",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 7
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 7
+    },
+    {
+      "name": "天下有情人 (合唱版)",
+      "artist": "澜雨临汀",
+      "sources": [
+        {
+          "source": "popular",
+          "rank": 7
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 7
     },
     {
       "name": "趁早",
@@ -177,230 +405,50 @@
         {
           "source": "hot",
           "rank": 8
-        },
-        {
-          "source": "popular",
-          "rank": 18
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 8
-    },
-    {
-      "name": "心动一半",
-      "artist": "Gareth.T",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 9
-        },
-        {
-          "source": "popular",
-          "rank": 8
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 8
-    },
-    {
-      "name": "Triple Threat",
-      "artist": "三Z-STUDIO/HOYO-MiX",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 12
-        },
-        {
-          "source": "rise",
-          "rank": 20
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 12
-    },
-    {
-      "name": "该怎么写我",
-      "artist": "白小白",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 13
-        },
-        {
-          "source": "popular",
-          "rank": 12
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 12
-    },
-    {
-      "name": "爱是神明",
-      "artist": "王赫野",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 14
-        },
-        {
-          "source": "rise",
-          "rank": 17
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 14
-    },
-    {
-      "name": "白日梦醒",
-      "artist": "周太初",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 20
-        },
-        {
-          "source": "popular",
-          "rank": 16
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 16
-    },
-    {
-      "name": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
-      "artist": "BESTie (베스티)",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 1
         }
       ],
       "sourceCount": 1,
-      "bestRank": 1
+      "bestRank": 8
     },
     {
-      "name": "我不难过",
+      "name": "你是我不该再想的姑娘",
+      "artist": "烟嗓船长",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 8
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 8
+    },
+    {
+      "name": "开始懂了",
       "artist": "孙燕姿",
       "sources": [
         {
           "source": "hot",
-          "rank": 3
+          "rank": 9
         }
       ],
       "sourceCount": 1,
-      "bestRank": 3
+      "bestRank": 9
     },
     {
-      "name": "天龙八部之宿敌",
-      "artist": "许嵩",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 5
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 5
-    },
-    {
-      "name": "Hong Kong (feat. 王菲季候风)",
-      "artist": "The Weeknd",
+      "name": "DEPENDS",
+      "artist": "XG",
       "sources": [
         {
           "source": "new",
-          "rank": 5
+          "rank": 9
         }
       ],
       "sourceCount": 1,
-      "bestRank": 5
+      "bestRank": 9
     },
     {
-      "name": "天下有情人 (合唱版)",
-      "artist": "澜雨临汀",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 5
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 5
-    },
-    {
-      "name": "12월의 기적 (十二月的奇迹)",
-      "artist": "EXO (엑소)",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 6
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 6
-    },
-    {
-      "name": "祝你一路顺风 (Live)",
-      "artist": "任贤齐/陈楚生",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 6
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 6
-    },
-    {
-      "name": "愿与愁",
-      "artist": "林俊杰",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 7
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 7
-    },
-    {
-      "name": "十二月的奇迹",
-      "artist": "罗言RollFlash",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 7
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 7
-    },
-    {
-      "name": "小时光",
-      "artist": "胡期皓",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 7
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 7
-    },
-    {
-      "name": "有一位懂我",
-      "artist": "MC 张天赋",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 8
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 8
-    },
-    {
-      "name": "小诗",
-      "artist": "魏晨",
+      "name": "Fever Beat",
+      "artist": "Timon",
       "sources": [
         {
           "source": "rise",
@@ -411,176 +459,128 @@
       "bestRank": 9
     },
     {
-      "name": "我怀念的",
-      "artist": "孙燕姿",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 10
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 10
-    },
-    {
-      "name": "DEPENDS",
-      "artist": "XG",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 10
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 10
-    },
-    {
-      "name": "첫 눈 (初雪)",
-      "artist": "EXO (엑소)",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 10
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 10
-    },
-    {
-      "name": "time machine (feat. aren park)",
-      "artist": "mj apanay/aren park",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 11
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 11
-    },
-    {
-      "name": "成全",
-      "artist": "江辰",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 11
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 11
-    },
-    {
-      "name": "Waking Up The City",
-      "artist": "EXO-KASE",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 11
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 11
-    },
-    {
-      "name": "开口前 (Live)",
-      "artist": "容祖儿/薛之谦/周深/刘宇宁",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 11
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 11
-    },
-    {
-      "name": "开始懂了",
-      "artist": "孙燕姿",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 12
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 12
-    },
-    {
-      "name": "Up & Gone",
-      "artist": "EXO-KASE",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 12
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 12
-    },
-    {
-      "name": "기억을 걷는 시간 (聚集记忆的时间)",
-      "artist": "Nell (넬)",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 13
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 13
-    },
-    {
-      "name": "Back To December",
-      "artist": "Taylor Swift",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 13
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 13
-    },
-    {
       "name": "我好像在哪见过你",
       "artist": "薛之谦",
       "sources": [
         {
           "source": "hot",
-          "rank": 14
+          "rank": 10
         }
       ],
       "sourceCount": 1,
-      "bestRank": 14
+      "bestRank": 10
     },
     {
-      "name": "Everybody Move",
-      "artist": "EXO-KASE",
+      "name": "武家坡2021 (Live)",
+      "artist": "萧敬腾/张淇",
       "sources": [
         {
           "source": "rise",
-          "rank": 14
+          "rank": 10
         }
       ],
       "sourceCount": 1,
-      "bestRank": 14
+      "bestRank": 10
     },
     {
-      "name": "传奇",
-      "artist": "李健",
+      "name": "恋人",
+      "artist": "李荣浩",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 11
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 11
+    },
+    {
+      "name": "祝你一路顺风 (Live)",
+      "artist": "任贤齐/陈楚生",
       "sources": [
         {
           "source": "popular",
-          "rank": 14
+          "rank": 11
         }
       ],
       "sourceCount": 1,
-      "bestRank": 14
+      "bestRank": 11
+    },
+    {
+      "name": "Always Online",
+      "artist": "林俊杰",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 12
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 12
+    },
+    {
+      "name": "我乘着风飞过来",
+      "artist": "洪辰/宁桓宇/熊出没",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 12
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 12
+    },
+    {
+      "name": "甲乙丙丁 (你我怎么两清)",
+      "artist": "李佳薇",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 13
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 13
+    },
+    {
+      "name": "牡丹亭",
+      "artist": "浅影阿",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 13
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 13
     },
     {
       "name": "雨爱",
       "artist": "杨丞琳",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 14
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 14
+    },
+    {
+      "name": "Lowkey",
+      "artist": "PLAVE (플레이브)/RIIZE (라이즈)",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 14
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 14
+    },
+    {
+      "name": "time machine (feat. aren park)",
+      "artist": "mj apanay/aren park",
       "sources": [
         {
           "source": "hot",
@@ -603,32 +603,8 @@
       "bestRank": 15
     },
     {
-      "name": "Cream",
-      "artist": "EXO-KASE",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 15
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 15
-    },
-    {
-      "name": "雪落昭苏",
-      "artist": "杨晓",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 15
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 15
-    },
-    {
-      "name": "甲乙丙丁 (你我怎么两清)",
-      "artist": "李佳薇",
+      "name": "爱错",
+      "artist": "王力宏",
       "sources": [
         {
           "source": "hot",
@@ -637,42 +613,6 @@
       ],
       "sourceCount": 1,
       "bestRank": 16
-    },
-    {
-      "name": "慌啥子嘛 (合唱版)",
-      "artist": "赵本山/赵大牛/球球",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 16
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 16
-    },
-    {
-      "name": "1 of them ones",
-      "artist": "EXO-KASE",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 16
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 16
-    },
-    {
-      "name": "恋人",
-      "artist": "李荣浩",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 17
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 17
     },
     {
       "name": "无人知晓的我",
@@ -680,6 +620,30 @@
       "sources": [
         {
           "source": "new",
+          "rank": 16
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 16
+    },
+    {
+      "name": "Never Mind",
+      "artist": "TheSeer/X80",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 16
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 16
+    },
+    {
+      "name": "기억을 걷는 시간 (聚集记忆的时间)",
+      "artist": "Nell (넬)",
+      "sources": [
+        {
+          "source": "hot",
           "rank": 17
         }
       ],
@@ -687,8 +651,44 @@
       "bestRank": 17
     },
     {
-      "name": "Always Online",
-      "artist": "林俊杰",
+      "name": "Like You",
+      "artist": "Yim Siwan",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 17
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 17
+    },
+    {
+      "name": "Renegade",
+      "artist": "THE SQUAD/IVE (아이브)/PUBG",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 17
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 17
+    },
+    {
+      "name": "十二月的奇迹 (Miracles in December) (Chinese Ver.)",
+      "artist": "EXO (엑소)",
+      "sources": [
+        {
+          "source": "popular",
+          "rank": 17
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 17
+    },
+    {
+      "name": "春娇与志明",
+      "artist": "街道办GDC/欧阳耀莹",
       "sources": [
         {
           "source": "hot",
@@ -699,8 +699,8 @@
       "bestRank": 18
     },
     {
-      "name": "Like You",
-      "artist": "Yim Siwan",
+      "name": "Triple Threat",
+      "artist": "三Z-STUDIO/HOYO-MiX",
       "sources": [
         {
           "source": "new",
@@ -711,8 +711,8 @@
       "bestRank": 18
     },
     {
-      "name": "Dirty On Me",
-      "artist": "EXO-KASE",
+      "name": "李香兰",
+      "artist": "张学友",
       "sources": [
         {
           "source": "rise",
@@ -723,8 +723,8 @@
       "bestRank": 18
     },
     {
-      "name": "爱错",
-      "artist": "王力宏",
+      "name": "情歌",
+      "artist": "梁静茹",
       "sources": [
         {
           "source": "hot",
@@ -747,8 +747,8 @@
       "bestRank": 19
     },
     {
-      "name": "Wonder",
-      "artist": "EXO-KASE",
+      "name": "黄色枫叶",
+      "artist": "薛之谦",
       "sources": [
         {
           "source": "rise",
@@ -759,8 +759,8 @@
       "bestRank": 19
     },
     {
-      "name": "I Love You",
-      "artist": "2NE1 (투애니 원)",
+      "name": "小时光",
+      "artist": "胡期皓",
       "sources": [
         {
           "source": "popular",
@@ -771,8 +771,20 @@
       "bestRank": 19
     },
     {
-      "name": "阿嚏",
-      "artist": "翟潇闻",
+      "name": "特别的人",
+      "artist": "方大同",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 20
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 20
+    },
+    {
+      "name": "Dancing in the Dark",
+      "artist": "A2O SOUL/A2O",
       "sources": [
         {
           "source": "new",
@@ -783,8 +795,20 @@
       "bestRank": 20
     },
     {
-      "name": "花香 (Live)",
-      "artist": "Tank吕建忠/曾沛慈",
+      "name": "万物可爱",
+      "artist": "王一博",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 20
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 20
+    },
+    {
+      "name": "白日梦醒",
+      "artist": "周太初",
       "sources": [
         {
           "source": "popular",
