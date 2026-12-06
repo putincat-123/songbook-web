@@ -51,7 +51,7 @@
 .hero-stage .signature{display:block;width:clamp(88px,20vw,106px);height:auto;margin-inline-start:auto;position:relative;z-index:1}
 .hero .hero-stage p.intro{margin-bottom:8px}
 .voice-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.voice-card{min-width:0;padding:17px 10px;text-align:center;border:1px solid var(--line);border-radius:6px;background:#fffaf1}.voice-cover{display:block;width:min(100%,172px);height:auto;aspect-ratio:1;object-fit:cover;margin:0 auto 9px;border-radius:3px;box-shadow:0 3px 10px rgba(47,33,23,.18)}.voice-card h3{margin:5px 0 10px;font-size:16px}.voice-card .button{padding:5px 10px;min-height:40px}.voice-card details{margin-top:9px;font-size:14px}.voice-card summary{cursor:pointer}.voice-card details p{color:var(--blue);font-weight:700;margin:2px 0 0}.voice-status{margin:10px 0 0;color:var(--muted)}@media(max-width:380px){.voice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.song-cover{display:block;width:100%;max-width:32rem;height:auto;margin:16px 0 12px;border-radius:5px;box-shadow:0 4px 14px rgba(47,33,23,.17)}
+.song-video{display:block;width:100%;max-width:32rem;height:auto;aspect-ratio:16/9;background:#203d4b;margin:16px 0 12px;border-radius:5px;box-shadow:0 4px 14px rgba(47,33,23,.17)}
 </style>
 </head>
 <body>
@@ -73,8 +73,12 @@
   <p class="eyebrow">谜屿四周年纪念曲</p>
   <h2 id="anniversary-song-title">《下一首歌见》</h2>
   <p class="lead">平时都是你唱歌给我们听。这一次，换我们送你一首歌。</p>
-  <img class="song-cover" src="assets/next-song-cover.jpg" alt="《下一首歌见》MV 封面，捷运车窗外是暮色中的海港" width="1280" height="720" loading="lazy" decoding="async">
-  <p class="place">完整版 · 含开场口白和片尾祝福</p>
+  <p class="place">完整版 MV · 含开场口白和片尾祝福</p>
+  <video class="song-video" controls playsinline preload="none" poster="assets/next-song-cover.jpg" width="1280" height="720" aria-label="观看《下一首歌见》完整版 MV">
+    <source src="mv" type="video/mp4">
+    <a href="mv">打开完整版 MV</a>
+  </video>
+  <p class="place">只听音频</p>
   <audio controls preload="none" aria-label="播放《下一首歌见》" style="display:block;width:100%;max-width:32rem">
     <source src="assets/next-song-anniversary.mp3" type="audio/mpeg">
     <a href="assets/next-song-anniversary.mp3">打开完整音频</a>
@@ -104,6 +108,7 @@
   const status = section.querySelector('.voice-status');
   const voice = new Audio();
   const song = document.querySelector('#anniversary-song audio');
+  const mv = document.querySelector('#anniversary-song video');
   let current = null;
   function reset() {
     if (!current) return;
@@ -113,6 +118,12 @@
   }
   voice.addEventListener('ended', reset);
   song?.addEventListener('play', () => {
+    mv?.pause();
+    voice.pause();
+    reset();
+  });
+  mv?.addEventListener('play', () => {
+    song?.pause();
     voice.pause();
     reset();
   });
@@ -127,6 +138,7 @@
     voice.pause();
     reset();
     song?.pause();
+    mv?.pause();
     voice.src = button.dataset.track;
     current = button;
     button.textContent = '暂停';
