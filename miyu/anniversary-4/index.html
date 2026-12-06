@@ -50,6 +50,7 @@
 
 .hero-stage .signature{display:block;width:clamp(88px,20vw,106px);height:auto;margin-inline-start:auto;position:relative;z-index:1}
 .hero .hero-stage p.intro{margin-bottom:8px}
+.voice-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.voice-card{min-width:0;padding:17px 10px;text-align:center;border:1px solid var(--line);border-radius:6px;background:#fffaf1}.voice-disc{width:42px;aspect-ratio:1;margin:0 auto;border-radius:50%;background:radial-gradient(circle,#faf6ed 0 6%,#b66d45 7% 25%,#203d4b 26% 45%,#415b64 46% 48%,#203d4b 49% 65%,#415b64 66% 68%,#203d4b 69%)}.voice-card h3{margin:5px 0 10px;font-size:16px}.voice-card .button{padding:5px 10px;min-height:40px}.voice-card details{margin-top:9px;font-size:14px}.voice-card summary{cursor:pointer}.voice-card details p{color:var(--blue);font-weight:700;margin:2px 0 0}.voice-status{margin:10px 0 0;color:var(--muted)}@media(max-width:380px){.voice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -79,7 +80,67 @@
   <p class="eyebrow" style="margin-top:1rem;letter-spacing:normal">词 / 曲 / MV 制作：布丁 &amp; AI 助理们</p>
 </section>
 <section id="records" class="section"><p class="eyebrow">把想说的话，放进唱片里</p><h2>这一张，留给你。</h2><p class="lead">留一首想听的歌、一段回忆，或一句四周年祝福。</p><a class="button" href="https://docs.qq.com/form/page/DWEhRZHdzQVBmcHRW" target="_blank" rel="noopener">寄存唱片，留下祝福</a></section>
+<section id="voice-records" class="section" aria-labelledby="voice-records-title">
+  <h2 id="voice-records-title">大哥，猜猜这张是谁留的？</h2>
+  <p class="lead">小耳朵说了同一句「四周年快乐」。随手挑一张唱片，听听看，你认得出谁？</p>
+  <ul class="voice-grid">
+    <li class="voice-card"><div class="voice-disc" aria-hidden="true"></div><h3>唱片 01</h3><button class="button light" type="button" data-track="assets/voice-01.m4a" aria-label="听祝福，唱片 01">听祝福</button><details><summary>揭晓是谁</summary><p>光砸</p></details></li>
+    <li class="voice-card"><div class="voice-disc" aria-hidden="true"></div><h3>唱片 02</h3><button class="button light" type="button" data-track="assets/voice-02.m4a" aria-label="听祝福，唱片 02">听祝福</button><details><summary>揭晓是谁</summary><p>晴琴</p></details></li>
+    <li class="voice-card"><div class="voice-disc" aria-hidden="true"></div><h3>唱片 03</h3><button class="button light" type="button" data-track="assets/voice-03.m4a" aria-label="听祝福，唱片 03">听祝福</button><details><summary>揭晓是谁</summary><p>小黄鱼</p></details></li>
+    <li class="voice-card"><div class="voice-disc" aria-hidden="true"></div><h3>唱片 04</h3><button class="button light" type="button" data-track="assets/voice-04.m4a" aria-label="听祝福，唱片 04">听祝福</button><details><summary>揭晓是谁</summary><p>玫玫</p></details></li>
+    <li class="voice-card"><div class="voice-disc" aria-hidden="true"></div><h3>唱片 05</h3><button class="button light" type="button" data-track="assets/voice-05.m4a" aria-label="听祝福，唱片 05">听祝福</button><details><summary>揭晓是谁</summary><p>布丁</p></details></li>
+    <li class="voice-card"><div class="voice-disc" aria-hidden="true"></div><h3>唱片 06</h3><button class="button light" type="button" data-track="assets/voice-06.m4a" aria-label="听祝福，唱片 06">听祝福</button><details><summary>揭晓是谁</summary><p>小玄子</p></details></li>
+    <li class="voice-card"><div class="voice-disc" aria-hidden="true"></div><h3>唱片 07</h3><button class="button light" type="button" data-track="assets/voice-07.m4a" aria-label="听祝福，唱片 07">听祝福</button><details><summary>揭晓是谁</summary><p>秋秋</p></details></li>
+    <li class="voice-card"><div class="voice-disc" aria-hidden="true"></div><h3>唱片 08</h3><button class="button light" type="button" data-track="assets/voice-08.m4a" aria-label="听祝福，唱片 08">听祝福</button><details><summary>揭晓是谁</summary><p>叮当</p></details></li>
+    <li class="voice-card"><div class="voice-disc" aria-hidden="true"></div><h3>唱片 09</h3><button class="button light" type="button" data-track="assets/voice-09.m4a" aria-label="听祝福，唱片 09">听祝福</button><details><summary>揭晓是谁</summary><p>小韦</p></details></li>
+  </ul>
+  <p class="voice-status" role="status"></p>
+</section>
 </main>
+<script>
+(() => {
+  const section = document.getElementById('voice-records');
+  const status = section.querySelector('.voice-status');
+  const voice = new Audio();
+  const song = document.querySelector('#anniversary-song audio');
+  let current = null;
+  function reset() {
+    if (!current) return;
+    current.textContent = '听祝福';
+    current.setAttribute('aria-label', '听祝福，' + current.closest('li').querySelector('h3').textContent);
+    current = null;
+  }
+  voice.addEventListener('ended', reset);
+  song?.addEventListener('play', () => {
+    voice.pause();
+    reset();
+  });
+  section.addEventListener('click', async (event) => {
+    const button = event.target.closest('button[data-track]');
+    if (!button) return;
+    if (current === button) {
+      voice.pause();
+      reset();
+      return;
+    }
+    voice.pause();
+    reset();
+    song?.pause();
+    voice.src = button.dataset.track;
+    current = button;
+    button.textContent = '暂停';
+    button.setAttribute('aria-label', '暂停，' + button.closest('li').querySelector('h3').textContent);
+    status.textContent = '';
+    try {
+      await voice.play();
+    } catch {
+      if (current !== button) return;
+      reset();
+      status.textContent = '音频暂时无法播放，请再点一次。';
+    }
+  });
+})();
+</script>
 <footer class="footer"><a href="missevan://live/868878322?from=web.0.0.0&amp;event_id_from=web.0.0.0">用猫耳 App 打开直播间</a></footer>
 <nav class="sticky" aria-label="活动入口"><a class="button light" href="https://fm.missevan.com/live/868878322" target="_blank" rel="noopener">进入直播间</a><a class="button" href="https://docs.qq.com/form/page/DWEhRZHdzQVBmcHRW" target="_blank" rel="noopener">留下祝福</a></nav>
 
