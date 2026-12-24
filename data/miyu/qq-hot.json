@@ -1,7 +1,55 @@
 {
   "provider": "qq_music",
-  "updatedAt": "2026-12-23T01:49:50.904Z",
+  "updatedAt": "2026-12-24T02:00:01.294Z",
   "songs": [
+    {
+      "name": "Enough",
+      "artist": "周深",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 2
+        },
+        {
+          "source": "new",
+          "rank": 1
+        },
+        {
+          "source": "rise",
+          "rank": 2
+        },
+        {
+          "source": "popular",
+          "rank": 2
+        }
+      ],
+      "sourceCount": 4,
+      "bestRank": 1
+    },
+    {
+      "name": "农民与土地",
+      "artist": "薛之谦",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 3
+        },
+        {
+          "source": "new",
+          "rank": 3
+        },
+        {
+          "source": "rise",
+          "rank": 3
+        },
+        {
+          "source": "popular",
+          "rank": 3
+        }
+      ],
+      "sourceCount": 4,
+      "bestRank": 3
+    },
     {
       "name": "葡萄成熟时",
       "artist": "陈奕迅",
@@ -28,95 +76,23 @@
       "sources": [
         {
           "source": "hot",
-          "rank": 7
+          "rank": 5
         },
         {
           "source": "new",
-          "rank": 1
-        },
-        {
-          "source": "rise",
-          "rank": 6
-        }
-      ],
-      "sourceCount": 3,
-      "bestRank": 1
-    },
-    {
-      "name": "Falling",
-      "artist": "鹭卓",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 4
-        },
-        {
-          "source": "rise",
           "rank": 2
         },
         {
-          "source": "popular",
-          "rank": 3
+          "source": "rise",
+          "rank": 17
         }
       ],
       "sourceCount": 3,
       "bestRank": 2
     },
     {
-      "name": "独白",
-      "artist": "单依纯",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 10
-        },
-        {
-          "source": "rise",
-          "rank": 3
-        },
-        {
-          "source": "popular",
-          "rank": 19
-        }
-      ],
-      "sourceCount": 3,
-      "bestRank": 3
-    },
-    {
-      "name": "过活",
-      "artist": "单依纯",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 11
-        },
-        {
-          "source": "rise",
-          "rank": 4
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 4
-    },
-    {
-      "name": "我还想她",
-      "artist": "林俊杰",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 5
-        },
-        {
-          "source": "popular",
-          "rank": 9
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 5
-    },
-    {
-      "name": "下一场雪",
-      "artist": "李昊",
+      "name": "向野",
+      "artist": "李宇春",
       "sources": [
         {
           "source": "new",
@@ -136,103 +112,7 @@
       "sources": [
         {
           "source": "new",
-          "rank": 6
-        },
-        {
-          "source": "popular",
-          "rank": 5
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 5
-    },
-    {
-      "name": "本来就不可能",
-      "artist": "单依纯",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 16
-        },
-        {
-          "source": "rise",
           "rank": 7
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 7
-    },
-    {
-      "name": "烈",
-      "artist": "单依纯",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 15
-        },
-        {
-          "source": "rise",
-          "rank": 8
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 8
-    },
-    {
-      "name": "暖雪",
-      "artist": "李昊",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 9
-        },
-        {
-          "source": "popular",
-          "rank": 15
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 9
-    },
-    {
-      "name": "大梦归",
-      "artist": "周深",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 15
-        },
-        {
-          "source": "rise",
-          "rank": 10
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 10
-    },
-    {
-      "name": "尘埃",
-      "artist": "王菲",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 14
-        },
-        {
-          "source": "popular",
-          "rank": 11
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 11
-    },
-    {
-      "name": "破晓",
-      "artist": "陈致逸/真栗/Vesper Sound",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 19
         },
         {
           "source": "popular",
@@ -240,7 +120,103 @@
         }
       ],
       "sourceCount": 2,
-      "bestRank": 12
+      "bestRank": 7
+    },
+    {
+      "name": "我还想她",
+      "artist": "林俊杰",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 8
+        },
+        {
+          "source": "popular",
+          "rank": 11
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 8
+    },
+    {
+      "name": "修·休",
+      "artist": "周笔畅/范晓萱",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 9
+        },
+        {
+          "source": "popular",
+          "rank": 18
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 9
+    },
+    {
+      "name": "爱像被风吹散的雪",
+      "artist": "戎大姨",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 10
+        },
+        {
+          "source": "popular",
+          "rank": 9
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 9
+    },
+    {
+      "name": "破晓",
+      "artist": "陈致逸/真栗/Vesper Sound",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 11
+        },
+        {
+          "source": "popular",
+          "rank": 13
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 11
+    },
+    {
+      "name": "下一场雪",
+      "artist": "李昊",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 14
+        },
+        {
+          "source": "popular",
+          "rank": 17
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 14
+    },
+    {
+      "name": "Falling",
+      "artist": "鹭卓",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 16
+        },
+        {
+          "source": "popular",
+          "rank": 16
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 16
     },
     {
       "name": "Love Story",
@@ -248,7 +224,7 @@
       "sources": [
         {
           "source": "new",
-          "rank": 17
+          "rank": 19
         },
         {
           "source": "popular",
@@ -256,7 +232,7 @@
         }
       ],
       "sourceCount": 2,
-      "bestRank": 17
+      "bestRank": 19
     },
     {
       "name": "一眼万年",
@@ -264,47 +240,11 @@
       "sources": [
         {
           "source": "hot",
-          "rank": 2
+          "rank": 4
         }
       ],
       "sourceCount": 1,
-      "bestRank": 2
-    },
-    {
-      "name": "成全",
-      "artist": "江辰",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 2
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 2
-    },
-    {
-      "name": "Stay With Me Beat",
-      "artist": "Eddie Chen",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 2
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 2
-    },
-    {
-      "name": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
-      "artist": "BESTie (베스티)",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 3
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 3
+      "bestRank": 4
     },
     {
       "name": "我不难过",
@@ -312,18 +252,6 @@
       "sources": [
         {
           "source": "new",
-          "rank": 3
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 3
-    },
-    {
-      "name": "我不难过",
-      "artist": "孙燕姿",
-      "sources": [
-        {
-          "source": "hot",
           "rank": 4
         }
       ],
@@ -331,8 +259,20 @@
       "bestRank": 4
     },
     {
-      "name": "如果有一天我不再等你 (李宗斌)",
-      "artist": "李宗斌",
+      "name": "你是我心内的一首歌 (Live)",
+      "artist": "欧阳娜娜/刘耀文",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 4
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 4
+    },
+    {
+      "name": "Stay With Me Beat",
+      "artist": "Eddie Chen",
       "sources": [
         {
           "source": "popular",
@@ -343,8 +283,8 @@
       "bestRank": 4
     },
     {
-      "name": "一曲微茫",
-      "artist": "郁可唯",
+      "name": "我很疯也可以闹",
+      "artist": "A-Lin",
       "sources": [
         {
           "source": "rise",
@@ -355,8 +295,20 @@
       "bestRank": 5
     },
     {
-      "name": "谢谢一辈子",
-      "artist": "成龙",
+      "name": "等不到那场婚礼",
+      "artist": "黑豆ado",
+      "sources": [
+        {
+          "source": "popular",
+          "rank": 5
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 5
+    },
+    {
+      "name": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
+      "artist": "BESTie (베스티)",
       "sources": [
         {
           "source": "hot",
@@ -372,6 +324,30 @@
       "sources": [
         {
           "source": "new",
+          "rank": 6
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 6
+    },
+    {
+      "name": "你",
+      "artist": "A-Lin",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 6
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 6
+    },
+    {
+      "name": "我不难过",
+      "artist": "孙燕姿",
+      "sources": [
+        {
+          "source": "hot",
           "rank": 7
         }
       ],
@@ -379,8 +355,20 @@
       "bestRank": 7
     },
     {
-      "name": "等不到那场婚礼",
-      "artist": "黑豆ado",
+      "name": "十面埋伏",
+      "artist": "陈奕迅",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 7
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 7
+    },
+    {
+      "name": "如果有一天我不再等你 (李宗斌)",
+      "artist": "李宗斌",
       "sources": [
         {
           "source": "popular",
@@ -389,18 +377,6 @@
       ],
       "sourceCount": 1,
       "bestRank": 7
-    },
-    {
-      "name": "愿与愁",
-      "artist": "林俊杰",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 8
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 8
     },
     {
       "name": "25°C",
@@ -415,8 +391,20 @@
       "bestRank": 8
     },
     {
-      "name": "桷风柔 (Live)",
-      "artist": "刘宇宁",
+      "name": "妈妈摇",
+      "artist": "A-Lin",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 8
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 8
+    },
+    {
+      "name": "短发女孩 (她留短发淡的妆)",
+      "artist": "Zzh/白允y",
       "sources": [
         {
           "source": "popular",
@@ -439,8 +427,8 @@
       "bestRank": 9
     },
     {
-      "name": "主角",
-      "artist": "王菲",
+      "name": "爱越滚越大",
+      "artist": "A-Lin",
       "sources": [
         {
           "source": "rise",
@@ -451,8 +439,8 @@
       "bestRank": 9
     },
     {
-      "name": "天龙八部之宿敌",
-      "artist": "许嵩",
+      "name": "谢谢一辈子",
+      "artist": "成龙",
       "sources": [
         {
           "source": "hot",
@@ -463,8 +451,20 @@
       "bestRank": 10
     },
     {
-      "name": "失落沙洲 (Live)",
-      "artist": "陈楚生/胡海泉",
+      "name": "爱了无所谓",
+      "artist": "A-Lin",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 10
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 10
+    },
+    {
+      "name": "有缘无份",
+      "artist": "文夫",
       "sources": [
         {
           "source": "popular",
@@ -473,6 +473,30 @@
       ],
       "sourceCount": 1,
       "bestRank": 10
+    },
+    {
+      "name": "愿与愁",
+      "artist": "林俊杰",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 11
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 11
+    },
+    {
+      "name": "想念你想我",
+      "artist": "Eric周兴哲",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 11
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 11
     },
     {
       "name": "我好像在哪见过你",
@@ -480,35 +504,47 @@
       "sources": [
         {
           "source": "hot",
-          "rank": 11
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 11
-    },
-    {
-      "name": "久久",
-      "artist": "李宇春",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 11
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 11
-    },
-    {
-      "name": "恋人",
-      "artist": "李荣浩",
-      "sources": [
-        {
-          "source": "hot",
           "rank": 12
         }
       ],
       "sourceCount": 1,
       "bestRank": 12
+    },
+    {
+      "name": "假姿态",
+      "artist": "伯远",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 12
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 12
+    },
+    {
+      "name": "最初那场雨",
+      "artist": "A-Lin",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 12
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 12
+    },
+    {
+      "name": "天龙八部之宿敌",
+      "artist": "许嵩",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 13
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 13
     },
     {
       "name": "心动一半",
@@ -516,30 +552,6 @@
       "sources": [
         {
           "source": "new",
-          "rank": 12
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 12
-    },
-    {
-      "name": "花开满篱院",
-      "artist": "谭松韵",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 12
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 12
-    },
-    {
-      "name": "我怀念的",
-      "artist": "孙燕姿",
-      "sources": [
-        {
-          "source": "hot",
           "rank": 13
         }
       ],
@@ -547,80 +559,80 @@
       "bestRank": 13
     },
     {
-      "name": "Got U",
-      "artist": "Nicholas Witt",
+      "name": "活成星空",
+      "artist": "A-Lin",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 13
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 13
+    },
+    {
+      "name": "恋人",
+      "artist": "李荣浩",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 14
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 14
+    },
+    {
+      "name": "海洋",
+      "artist": "A-Lin",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 14
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 14
+    },
+    {
+      "name": "小步舞曲",
+      "artist": "陈绮贞",
+      "sources": [
+        {
+          "source": "popular",
+          "rank": 14
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 14
+    },
+    {
+      "name": "大梦归",
+      "artist": "周深",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 15
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 15
+    },
+    {
+      "name": "我见过你",
+      "artist": "王赫野",
       "sources": [
         {
           "source": "new",
-          "rank": 13
+          "rank": 15
         }
       ],
       "sourceCount": 1,
-      "bestRank": 13
+      "bestRank": 15
     },
     {
-      "name": "少女",
-      "artist": "赵雷",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 13
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 13
-    },
-    {
-      "name": "慢半拍 (Live)",
-      "artist": "侯明昊",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 13
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 13
-    },
-    {
-      "name": "认真的雪",
-      "artist": "薛之谦",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 14
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 14
-    },
-    {
-      "name": "借过一下 (Live)",
-      "artist": "陈小春",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 14
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 14
-    },
-    {
-      "name": "短发女孩 (她留短发淡的妆)",
-      "artist": "Zzh/白允y",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 14
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 14
-    },
-    {
-      "name": "哭戏（叫你滚也是慈悲）",
-      "artist": "乡野音频",
+      "name": "最佳损友",
+      "artist": "陈奕迅",
       "sources": [
         {
           "source": "rise",
@@ -631,47 +643,47 @@
       "bestRank": 15
     },
     {
+      "name": "滚滚红尘 (Live)",
+      "artist": "毛不易/许飞",
+      "sources": [
+        {
+          "source": "popular",
+          "rank": 15
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 15
+    },
+    {
+      "name": "我怀念的",
+      "artist": "孙燕姿",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 16
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 16
+    },
+    {
+      "name": "圣诞结",
+      "artist": "陈奕迅",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 16
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 16
+    },
+    {
       "name": "Always Online",
       "artist": "林俊杰",
       "sources": [
         {
           "source": "hot",
-          "rank": 16
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 16
-    },
-    {
-      "name": "借漫天的雪",
-      "artist": "张太保",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 16
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 16
-    },
-    {
-      "name": "爱像被风吹散的雪",
-      "artist": "戎大姨",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 16
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 16
-    },
-    {
-      "name": "Call your name (Gv)",
-      "artist": "澤野弘之 (さわの ひろゆき)/R!N/Gemie",
-      "sources": [
-        {
-          "source": "hot",
           "rank": 17
         }
       ],
@@ -679,76 +691,16 @@
       "bestRank": 17
     },
     {
-      "name": "霸王别姬",
-      "artist": "薛之谦/张靓颖",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 17
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 17
-    },
-    {
-      "name": "有缘无份",
-      "artist": "文夫",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 17
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 17
-    },
-    {
-      "name": "甲乙丙丁 (你我怎么两清)",
-      "artist": "李佳薇",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 18
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 18
-    },
-    {
-      "name": "Feels Like D4YONE",
-      "artist": "D4YONE+/沈叙律（Ethan）/姜泰元（Samuel）/尹灿（Jason）",
+      "name": "独白",
+      "artist": "单依纯",
       "sources": [
         {
           "source": "new",
-          "rank": 18
+          "rank": 17
         }
       ],
       "sourceCount": 1,
-      "bestRank": 18
-    },
-    {
-      "name": "静待清光",
-      "artist": "许明明",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 18
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 18
-    },
-    {
-      "name": "爱我还是他 (Live)",
-      "artist": "徐洁儿/曾沛慈",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 18
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 18
+      "bestRank": 17
     },
     {
       "name": "雨爱",
@@ -756,6 +708,42 @@
       "sources": [
         {
           "source": "hot",
+          "rank": 18
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 18
+    },
+    {
+      "name": "分身情人",
+      "artist": "en (王翊恩)",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 18
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 18
+    },
+    {
+      "name": "谢谢我很好",
+      "artist": "A-Lin",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 18
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 18
+    },
+    {
+      "name": "爱错",
+      "artist": "王力宏",
+      "sources": [
+        {
+          "source": "hot",
           "rank": 19
         }
       ],
@@ -763,8 +751,8 @@
       "bestRank": 19
     },
     {
-      "name": "一点",
-      "artist": "Muyoi/Pezzi",
+      "name": "富士山下",
+      "artist": "陈奕迅",
       "sources": [
         {
           "source": "rise",
@@ -775,8 +763,20 @@
       "bestRank": 19
     },
     {
-      "name": "爱错",
-      "artist": "王力宏",
+      "name": "爱得太深",
+      "artist": "周传雄",
+      "sources": [
+        {
+          "source": "popular",
+          "rank": 19
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 19
+    },
+    {
+      "name": "甲乙丙丁 (你我怎么两清)",
+      "artist": "李佳薇",
       "sources": [
         {
           "source": "hot",
@@ -787,8 +787,8 @@
       "bestRank": 20
     },
     {
-      "name": "分身情人",
-      "artist": "en (王翊恩)",
+      "name": "Got U",
+      "artist": "Nicholas Witt",
       "sources": [
         {
           "source": "new",
@@ -799,8 +799,8 @@
       "bestRank": 20
     },
     {
-      "name": "学不会",
-      "artist": "林俊杰",
+      "name": "单车",
+      "artist": "陈奕迅",
       "sources": [
         {
           "source": "rise",
