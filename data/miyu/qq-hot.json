@@ -1,6 +1,6 @@
 {
   "provider": "qq_music",
-  "updatedAt": "2026-12-25T01:57:03.320Z",
+  "updatedAt": "2026-12-26T01:52:47.183Z",
   "songs": [
     {
       "name": "白日梦醒",
@@ -15,36 +15,32 @@
           "rank": 1
         },
         {
-          "source": "rise",
-          "rank": 3
-        },
-        {
           "source": "popular",
-          "rank": 7
-        }
-      ],
-      "sourceCount": 4,
-      "bestRank": 1
-    },
-    {
-      "name": "破晓",
-      "artist": "陈致逸/真栗/Vesper Sound",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 8
-        },
-        {
-          "source": "rise",
-          "rank": 7
-        },
-        {
-          "source": "popular",
-          "rank": 10
+          "rank": 4
         }
       ],
       "sourceCount": 3,
-      "bestRank": 7
+      "bestRank": 1
+    },
+    {
+      "name": "圣诞结",
+      "artist": "陈奕迅",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 11
+        },
+        {
+          "source": "rise",
+          "rank": 1
+        },
+        {
+          "source": "popular",
+          "rank": 5
+        }
+      ],
+      "sourceCount": 3,
+      "bestRank": 1
     },
     {
       "name": "葡萄成熟时",
@@ -63,20 +59,20 @@
       "bestRank": 1
     },
     {
-      "name": "燕尾蝶",
-      "artist": "宋雨琦 (YUQI) (우기)",
+      "name": "All I Want For Christmas Is You",
+      "artist": "Mariah Carey",
       "sources": [
         {
-          "source": "new",
-          "rank": 16
+          "source": "rise",
+          "rank": 2
         },
         {
-          "source": "rise",
-          "rank": 1
+          "source": "popular",
+          "rank": 11
         }
       ],
       "sourceCount": 2,
-      "bestRank": 1
+      "bestRank": 2
     },
     {
       "name": "Enough",
@@ -84,23 +80,7 @@
       "sources": [
         {
           "source": "new",
-          "rank": 2
-        },
-        {
-          "source": "popular",
-          "rank": 2
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 2
-    },
-    {
-      "name": "等不到那场婚礼",
-      "artist": "黑豆ado",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 8
+          "rank": 5
         },
         {
           "source": "popular",
@@ -111,8 +91,24 @@
       "bestRank": 3
     },
     {
-      "name": "等一场雪",
-      "artist": "金润吉",
+      "name": "Santa Tell Me",
+      "artist": "Ariana Grande",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 3
+        },
+        {
+          "source": "popular",
+          "rank": 13
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 3
+    },
+    {
+      "name": "时差",
+      "artist": "钱锟 (KUN)",
       "sources": [
         {
           "source": "new",
@@ -120,7 +116,7 @@
         },
         {
           "source": "popular",
-          "rank": 13
+          "rank": 16
         }
       ],
       "sourceCount": 2,
@@ -132,79 +128,15 @@
       "sources": [
         {
           "source": "new",
-          "rank": 9
-        },
-        {
-          "source": "popular",
-          "rank": 4
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 4
-    },
-    {
-      "name": "凡人歌",
-      "artist": "Yamy郭颖",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 7
-        },
-        {
-          "source": "popular",
-          "rank": 8
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 7
-    },
-    {
-      "name": "少女",
-      "artist": "赵雷",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 10
-        },
-        {
-          "source": "popular",
-          "rank": 12
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 10
-    },
-    {
-      "name": "爱得太深",
-      "artist": "周传雄",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 19
-        },
-        {
-          "source": "popular",
           "rank": 11
-        }
-      ],
-      "sourceCount": 2,
-      "bestRank": 11
-    },
-    {
-      "name": "爱像被风吹散的雪",
-      "artist": "戎大姨",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 12
         },
         {
           "source": "popular",
-          "rank": 14
+          "rank": 6
         }
       ],
       "sourceCount": 2,
-      "bestRank": 12
+      "bestRank": 6
     },
     {
       "name": "我愿意（I Do）",
@@ -212,7 +144,87 @@
       "sources": [
         {
           "source": "new",
-          "rank": 20
+          "rank": 7
+        },
+        {
+          "source": "popular",
+          "rank": 14
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 7
+    },
+    {
+      "name": "破晓",
+      "artist": "陈致逸/真栗/Vesper Sound",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 9
+        },
+        {
+          "source": "popular",
+          "rank": 7
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 7
+    },
+    {
+      "name": "凡人歌",
+      "artist": "Yamy郭颖",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 8
+        },
+        {
+          "source": "popular",
+          "rank": 10
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 8
+    },
+    {
+      "name": "Snowman",
+      "artist": "Sia",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 9
+        },
+        {
+          "source": "popular",
+          "rank": 18
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 9
+    },
+    {
+      "name": "模特",
+      "artist": "李荣浩",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 13
+        },
+        {
+          "source": "popular",
+          "rank": 12
+        }
+      ],
+      "sourceCount": 2,
+      "bestRank": 12
+    },
+    {
+      "name": "Love Story",
+      "artist": "Ghost (王琳凯)",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 16
         },
         {
           "source": "popular",
@@ -220,14 +232,26 @@
         }
       ],
       "sourceCount": 2,
-      "bestRank": 19
+      "bestRank": 16
     },
     {
-      "name": "纯真",
-      "artist": "杨千嬅",
+      "name": "我不难过",
+      "artist": "李荣浩",
       "sources": [
         {
-          "source": "rise",
+          "source": "new",
+          "rank": 2
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 2
+    },
+    {
+      "name": "等不到那场婚礼",
+      "artist": "黑豆ado",
+      "sources": [
+        {
+          "source": "popular",
           "rank": 2
         }
       ],
@@ -247,8 +271,8 @@
       "bestRank": 3
     },
     {
-      "name": "我不难过",
-      "artist": "李荣浩",
+      "name": "向野",
+      "artist": "李宇春",
       "sources": [
         {
           "source": "new",
@@ -271,8 +295,8 @@
       "bestRank": 4
     },
     {
-      "name": "真实 (REAL)",
-      "artist": "刘雨昕",
+      "name": "Last Christmas",
+      "artist": "Taylor Swift",
       "sources": [
         {
           "source": "rise",
@@ -295,35 +319,11 @@
       "bestRank": 5
     },
     {
-      "name": "向野",
-      "artist": "李宇春",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 5
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 5
-    },
-    {
-      "name": "雌雄同体",
-      "artist": "陈珊妮",
+      "name": "Lonely Christmas",
+      "artist": "陈奕迅",
       "sources": [
         {
           "source": "rise",
-          "rank": 5
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 5
-    },
-    {
-      "name": "Stay With Me Beat",
-      "artist": "Eddie Chen",
-      "sources": [
-        {
-          "source": "popular",
           "rank": 5
         }
       ],
@@ -343,8 +343,8 @@
       "bestRank": 6
     },
     {
-      "name": "爱人其实不辛苦",
-      "artist": "王栎鑫",
+      "name": "侥心（感受不到我的痛苦）",
+      "artist": "王唯旖",
       "sources": [
         {
           "source": "new",
@@ -355,23 +355,11 @@
       "bestRank": 6
     },
     {
-      "name": "哭戏（叫你滚也是慈悲）",
-      "artist": "乡野音频",
+      "name": "Last Christmas",
+      "artist": "Ariana Grande",
       "sources": [
         {
           "source": "rise",
-          "rank": 6
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 6
-    },
-    {
-      "name": "短发女孩 (她留短发淡的妆)",
-      "artist": "Zzh/白允y",
-      "sources": [
-        {
-          "source": "popular",
           "rank": 6
         }
       ],
@@ -391,8 +379,20 @@
       "bestRank": 7
     },
     {
-      "name": "白日梦醒",
-      "artist": "周太初",
+      "name": "Christmas List",
+      "artist": "Anson Seabra",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 7
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 7
+    },
+    {
+      "name": "我好像在哪见过你",
+      "artist": "薛之谦",
       "sources": [
         {
           "source": "hot",
@@ -403,8 +403,32 @@
       "bestRank": 8
     },
     {
-      "name": "谢谢一辈子",
-      "artist": "成龙",
+      "name": "初雪 (Chinese Ver.)",
+      "artist": "EXO (엑소)",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 8
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 8
+    },
+    {
+      "name": "短发女孩 (她留短发淡的妆)",
+      "artist": "Zzh/白允y",
+      "sources": [
+        {
+          "source": "popular",
+          "rank": 8
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 8
+    },
+    {
+      "name": "白日梦醒",
+      "artist": "周太初",
       "sources": [
         {
           "source": "hot",
@@ -415,20 +439,8 @@
       "bestRank": 9
     },
     {
-      "name": "最重要的小事",
-      "artist": "白安",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 9
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 9
-    },
-    {
-      "name": "有缘无份",
-      "artist": "文夫",
+      "name": "少女",
+      "artist": "赵雷",
       "sources": [
         {
           "source": "popular",
@@ -439,40 +451,16 @@
       "bestRank": 9
     },
     {
-      "name": "我好像在哪见过你",
-      "artist": "薛之谦",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 10
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 10
-    },
-    {
-      "name": "侥心（感受不到我的痛苦）",
-      "artist": "王唯旖",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 10
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 10
-    },
-    {
       "name": "天龙八部之宿敌",
       "artist": "许嵩",
       "sources": [
         {
           "source": "hot",
-          "rank": 11
+          "rank": 10
         }
       ],
       "sourceCount": 1,
-      "bestRank": 11
+      "bestRank": 10
     },
     {
       "name": "25°C",
@@ -480,15 +468,27 @@
       "sources": [
         {
           "source": "new",
-          "rank": 11
+          "rank": 10
         }
       ],
       "sourceCount": 1,
-      "bestRank": 11
+      "bestRank": 10
     },
     {
-      "name": "借漫天的雪",
-      "artist": "张太保",
+      "name": "圣诞星 (feat. 杨瑞代)",
+      "artist": "周杰伦",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 10
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 10
+    },
+    {
+      "name": "クリスマスソング (圣诞歌)",
+      "artist": "back number (バックナンバー)",
       "sources": [
         {
           "source": "rise",
@@ -499,8 +499,8 @@
       "bestRank": 11
     },
     {
-      "name": "恋人",
-      "artist": "李荣浩",
+      "name": "谢谢一辈子",
+      "artist": "成龙",
       "sources": [
         {
           "source": "hot",
@@ -511,64 +511,28 @@
       "bestRank": 12
     },
     {
-      "name": "左转灯 (1000 Times +1)",
-      "artist": "派伟俊/mac ova seas",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 12
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 12
-    },
-    {
-      "name": "我怀念的",
-      "artist": "孙燕姿",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 13
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 13
-    },
-    {
-      "name": "人质宝贝",
-      "artist": "丁程鑫",
+      "name": "爱像被风吹散的雪",
+      "artist": "戎大姨",
       "sources": [
         {
           "source": "new",
-          "rank": 13
+          "rank": 12
         }
       ],
       "sourceCount": 1,
-      "bestRank": 13
+      "bestRank": 12
     },
     {
-      "name": "Santa Tell Me",
-      "artist": "Ariana Grande",
+      "name": "Underneath the Tree",
+      "artist": "Kelly Clarkson",
       "sources": [
         {
           "source": "rise",
-          "rank": 13
+          "rank": 12
         }
       ],
       "sourceCount": 1,
-      "bestRank": 13
-    },
-    {
-      "name": "Always Online",
-      "artist": "林俊杰",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 14
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 14
+      "bestRank": 12
     },
     {
       "name": "尘埃",
@@ -576,6 +540,30 @@
       "sources": [
         {
           "source": "new",
+          "rank": 13
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 13
+    },
+    {
+      "name": "Jingle Bells (中文新版)",
+      "artist": "库库小队",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 13
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 13
+    },
+    {
+      "name": "恋人",
+      "artist": "李荣浩",
+      "sources": [
+        {
+          "source": "hot",
           "rank": 14
         }
       ],
@@ -583,8 +571,20 @@
       "bestRank": 14
     },
     {
-      "name": "9 Days",
-      "artist": "RIIZE (라이즈)",
+      "name": "心动一半",
+      "artist": "Gareth.T",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 14
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 14
+    },
+    {
+      "name": "你是我心内的一首歌 (Live)",
+      "artist": "欧阳娜娜/刘耀文",
       "sources": [
         {
           "source": "rise",
@@ -595,8 +595,8 @@
       "bestRank": 14
     },
     {
-      "name": "雨爱",
-      "artist": "杨丞琳",
+      "name": "我怀念的",
+      "artist": "孙燕姿",
       "sources": [
         {
           "source": "hot",
@@ -619,8 +619,8 @@
       "bestRank": 15
     },
     {
-      "name": "海底 (Deep)",
-      "artist": "鹿晗",
+      "name": "十二月的奇迹 (Miracles in December) (Chinese Ver.)",
+      "artist": "EXO (엑소)",
       "sources": [
         {
           "source": "rise",
@@ -631,8 +631,8 @@
       "bestRank": 15
     },
     {
-      "name": "学不会",
-      "artist": "林俊杰",
+      "name": "Stay With Me Beat",
+      "artist": "Eddie Chen",
       "sources": [
         {
           "source": "popular",
@@ -641,6 +641,78 @@
       ],
       "sourceCount": 1,
       "bestRank": 15
+    },
+    {
+      "name": "Always Online",
+      "artist": "林俊杰",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 16
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 16
+    },
+    {
+      "name": "Rockin' Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 16
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 16
+    },
+    {
+      "name": "雨爱",
+      "artist": "杨丞琳",
+      "sources": [
+        {
+          "source": "hot",
+          "rank": 17
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 17
+    },
+    {
+      "name": "一别经年",
+      "artist": "林润欣",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 17
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 17
+    },
+    {
+      "name": "铃儿响叮当Jingle Bells (圣诞新版)",
+      "artist": "库库小队/曾宇哲/蒲姿锦",
+      "sources": [
+        {
+          "source": "rise",
+          "rank": 17
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 17
+    },
+    {
+      "name": "有缘无份",
+      "artist": "文夫",
+      "sources": [
+        {
+          "source": "popular",
+          "rank": 17
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 17
     },
     {
       "name": "爱错",
@@ -648,90 +720,6 @@
       "sources": [
         {
           "source": "hot",
-          "rank": 16
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 16
-    },
-    {
-      "name": "SASSY",
-      "artist": "王奕",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 16
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 16
-    },
-    {
-      "name": "滚滚红尘 (Live)",
-      "artist": "毛不易/许飞",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 16
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 16
-    },
-    {
-      "name": "大梦归",
-      "artist": "周深",
-      "sources": [
-        {
-          "source": "hot",
-          "rank": 17
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 17
-    },
-    {
-      "name": "心动一半",
-      "artist": "Gareth.T",
-      "sources": [
-        {
-          "source": "new",
-          "rank": 17
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 17
-    },
-    {
-      "name": "街角的晚风",
-      "artist": "陈小春",
-      "sources": [
-        {
-          "source": "rise",
-          "rank": 17
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 17
-    },
-    {
-      "name": "伞",
-      "artist": "江辰",
-      "sources": [
-        {
-          "source": "popular",
-          "rank": 17
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 17
-    },
-    {
-      "name": "情歌",
-      "artist": "梁静茹",
-      "sources": [
-        {
-          "source": "hot",
           "rank": 18
         }
       ],
@@ -739,8 +727,8 @@
       "bestRank": 18
     },
     {
-      "name": "分身情人",
-      "artist": "en (王翊恩)",
+      "name": "该怎么写我",
+      "artist": "程响",
       "sources": [
         {
           "source": "new",
@@ -751,23 +739,11 @@
       "bestRank": 18
     },
     {
-      "name": "模特",
-      "artist": "李荣浩",
+      "name": "The Christmas Song(Merry Christmas To You) (Remastered 1999)",
+      "artist": "Nat King Cole",
       "sources": [
         {
           "source": "rise",
-          "rank": 18
-        }
-      ],
-      "sourceCount": 1,
-      "bestRank": 18
-    },
-    {
-      "name": "Gouyza!(FUNK)",
-      "artist": "VodKe",
-      "sources": [
-        {
-          "source": "popular",
           "rank": 18
         }
       ],
@@ -787,8 +763,20 @@
       "bestRank": 19
     },
     {
-      "name": "没有你是漫长雨季",
-      "artist": "梓渝",
+      "name": "我真的不难过",
+      "artist": "Mogoo蘑菇",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 19
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 19
+    },
+    {
+      "name": "첫 눈 (初雪)",
+      "artist": "EXO (엑소)",
       "sources": [
         {
           "source": "rise",
@@ -799,8 +787,8 @@
       "bestRank": 19
     },
     {
-      "name": "江南",
-      "artist": "林俊杰",
+      "name": "演员",
+      "artist": "薛之谦",
       "sources": [
         {
           "source": "hot",
@@ -811,8 +799,20 @@
       "bestRank": 20
     },
     {
-      "name": "看了一出令我流泪的爱情电影",
-      "artist": "容祖儿",
+      "name": "爱得太深",
+      "artist": "周传雄",
+      "sources": [
+        {
+          "source": "new",
+          "rank": 20
+        }
+      ],
+      "sourceCount": 1,
+      "bestRank": 20
+    },
+    {
+      "name": "Oh Santa!",
+      "artist": "Mariah Carey/Ariana Grande/Jennifer Hudson",
       "sources": [
         {
           "source": "rise",
@@ -823,8 +823,8 @@
       "bestRank": 20
     },
     {
-      "name": "我真的不难过",
-      "artist": "Mogoo蘑菇",
+      "name": "借漫天的雪",
+      "artist": "张太保",
       "sources": [
         {
           "source": "popular",
