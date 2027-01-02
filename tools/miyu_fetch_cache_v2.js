@@ -25,30 +25,70 @@
     url.searchParams.delete('t');
 
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), requestTimeoutMs);
+    let timer;
+    const timeout = new Promise((_, reject) => {
+      timer = setTimeout(() => {
+        controller.abort();
+        reject(new Error('Song library request timed out'));
+      }, requestTimeoutMs);
+    });
     try {
-      const response = await nativeFetch(url, { ...init, cache: cacheMode, signal: controller.signal });
-      const body = await response.text();
-      if (response.ok) {
-        const data = JSON.parse(body);
-        const songs = Array.isArray(data) ? data : (data?.songs || data?.data);
-        if (!Array.isArray(songs)) throw new Error('Invalid song library format');
-      }
-      return {
-        body,
-        status: response.status,
-        statusText: response.statusText,
-        headers: [...response.headers.entries()]
-      };
+      return await Promise.race([timeout, (async () => {
+        const response = await nativeFetch(url, { ...init, cache: cacheMode, signal: controller.signal });
+        const body = await response.text();
+        if (response.ok) validateSongs(body);
+        return {
+          body,
+          status: response.status,
+          statusText: response.statusText,
+          headers: [...response.headers.entries()]
+        };
+      })()]);
     } finally {
       clearTimeout(timer);
     }
   }
 
-  async function loadSongs(input, init) {
-    const first = await readOnce(input, init, 'no-cache').catch(() => null);
-    if (first && first.status < 500) return first;
-    return readOnce(input, init, 'reload');
+  function validateSongs(body) {
+    const data = JSON.parse(body);
+    const songs = Array.isArray(data) ? data : (data?.songs || data?.data);
+    if (!Array.isArray(songs) || !songs.some(song => song?.name || song?.songName || song?.title)) {
+      throw new Error('Invalid song library format');
+    }
+  }
+
+  function showStatus(state) {
+    const notice = document.getElementById('miyuLibraryNotice');
+    if (!notice) return;
+    notice.dataset.state = state;
+    notice.hidden = state === 'online';
+    notice.querySelector('span').textContent = state === 'backup'
+      ? '线上曲库暂时连不上，已载入本机上次的曲库。'
+      : '曲库载入失败，可以点「重试」或打开备用入口。';
+  }
+
+  async function loadSongs(input, init, key) {
+    const storageKey = 'miyu-library-backup:' + key;
+    const attempt = cacheMode => readOnce(input, init, cacheMode).catch(() => null);
+    let snapshot = await attempt('no-cache');
+    if (snapshot?.status !== 200) snapshot = await attempt('reload');
+    if (snapshot?.status === 200) {
+      try { localStorage.setItem(storageKey, snapshot.body); } catch {}
+      showStatus('online');
+      return snapshot;
+    }
+
+    try {
+      const body = localStorage.getItem(storageKey);
+      if (body) {
+        validateSongs(body);
+        showStatus('backup');
+        return { body, status: 200, statusText: 'OK', headers: [['content-type', 'application/json']] };
+      }
+    } catch {}
+
+    showStatus('failed');
+    throw new Error('Song library unavailable');
   }
 
   function cloneResponse(snapshot) {
@@ -65,7 +105,7 @@
         (typeof Request !== 'undefined' && input instanceof Request)) return nativeFetch(input, init);
 
     if (!cache.has(key)) {
-      const pending = loadSongs(input, init);
+      const pending = loadSongs(input, init, key);
       cache.set(key, pending);
       const clearFailedRequest = () => {
         if (cache.get(key) === pending) cache.delete(key);
