@@ -4,6 +4,7 @@
 
   const nativeFetch = window.fetch.bind(window);
   const cache = new Map();
+  const requestTimeoutMs = 5000;
 
   function getKey(input) {
     try {
@@ -11,24 +12,43 @@
       if (!raw) return '';
       const url = new URL(raw, location.href);
       const match = url.pathname.match(/\/data\/([^/]+)\/songs\.json$/i);
-      return match ? `songs:${decodeURIComponent(match[1]).toLowerCase()}` : '';
+      return match && url.origin === location.origin
+        ? `songs:${decodeURIComponent(match[1]).toLowerCase()}` : '';
     } catch {
       return '';
     }
   }
 
-  async function readOnce(input, init, key) {
-    const response = await nativeFetch(input, init);
-    const body = await response.text();
-    if (!response.ok) {
-      cache.delete(key);
+  async function readOnce(input, init, cacheMode) {
+    const raw = typeof input === 'string' || input instanceof URL ? String(input) : input.url;
+    const url = new URL(raw, location.href);
+    url.searchParams.delete('t');
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), requestTimeoutMs);
+    try {
+      const response = await nativeFetch(url, { ...init, cache: cacheMode, signal: controller.signal });
+      const body = await response.text();
+      if (response.ok) {
+        const data = JSON.parse(body);
+        const songs = Array.isArray(data) ? data : (data?.songs || data?.data);
+        if (!Array.isArray(songs)) throw new Error('Invalid song library format');
+      }
+      return {
+        body,
+        status: response.status,
+        statusText: response.statusText,
+        headers: [...response.headers.entries()]
+      };
+    } finally {
+      clearTimeout(timer);
     }
-    return {
-      body,
-      status: response.status,
-      statusText: response.statusText,
-      headers: [...response.headers.entries()]
-    };
+  }
+
+  async function loadSongs(input, init) {
+    const first = await readOnce(input, init, 'no-cache').catch(() => null);
+    if (first && first.status < 500) return first;
+    return readOnce(input, init, 'reload');
   }
 
   function cloneResponse(snapshot) {
@@ -41,13 +61,18 @@
 
   window.fetch = async function(input, init) {
     const key = getKey(input);
-    if (!key) return nativeFetch(input, init);
+    if (!key || init?.signal || (init?.method && init.method !== 'GET') ||
+        (typeof Request !== 'undefined' && input instanceof Request)) return nativeFetch(input, init);
 
     if (!cache.has(key)) {
-      cache.set(key, readOnce(input, init, key).catch(err => {
-        cache.delete(key);
-        throw err;
-      }));
+      const pending = loadSongs(input, init);
+      cache.set(key, pending);
+      const clearFailedRequest = () => {
+        if (cache.get(key) === pending) cache.delete(key);
+      };
+      pending.then(snapshot => {
+        if (snapshot.status < 200 || snapshot.status >= 300) clearFailedRequest();
+      }, clearFailedRequest);
     }
 
     const snapshot = await cache.get(key);
